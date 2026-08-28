@@ -1,0 +1,13 @@
+C:\Users\pc\Desktop\4 año 2sem\Ing Sistemas 2\CaidaLibre\CaidaLibre\bin\Debug\CaidaLibre.exe.config
+C:\Users\pc\Desktop\4 año 2sem\Ing Sistemas 2\CaidaLibre\CaidaLibre\bin\Debug\CaidaLibre.exe
+C:\Users\pc\Desktop\4 año 2sem\Ing Sistemas 2\CaidaLibre\CaidaLibre\bin\Debug\CaidaLibre.pdb
+C:\Users\pc\Desktop\4 año 2sem\Ing Sistemas 2\CaidaLibre\CaidaLibre\bin\Debug\DevComponents.DotNetBar2.dll
+C:\Users\pc\Desktop\4 año 2sem\Ing Sistemas 2\CaidaLibre\CaidaLibre\bin\Debug\DevComponents.DotNetBar2.xml
+C:\Users\pc\Desktop\4 año 2sem\Ing Sistemas 2\CaidaLibre\CaidaLibre\obj\Debug\CaidaLibre.csproj.AssemblyReference.cache
+C:\Users\pc\Desktop\4 año 2sem\Ing Sistemas 2\CaidaLibre\CaidaLibre\obj\Debug\CaidaLibre.Form1.resources
+C:\Users\pc\Desktop\4 año 2sem\Ing Sistemas 2\CaidaLibre\CaidaLibre\obj\Debug\CaidaLibre.Properties.Resources.resources
+C:\Users\pc\Desktop\4 año 2sem\Ing Sistemas 2\CaidaLibre\CaidaLibre\obj\Debug\CaidaLibre.csproj.GenerateResource.cache
+C:\Users\pc\Desktop\4 año 2sem\Ing Sistemas 2\CaidaLibre\CaidaLibre\obj\Debug\CaidaLibre.csproj.CoreCompileInputs.cache
+C:\Users\pc\Desktop\4 año 2sem\Ing Sistemas 2\CaidaLibre\CaidaLibre\obj\Debug\CaidaLibre.csproj.Up2Date
+C:\Users\pc\Desktop\4 año 2sem\Ing Sistemas 2\CaidaLibre\CaidaLibre\obj\Debug\CaidaLibre.exe
+C:\Users\pc\Desktop\4 año 2sem\Ing Sistemas 2\CaidaLibre\CaidaLibre\obj\Debug\CaidaLibre.pdb
